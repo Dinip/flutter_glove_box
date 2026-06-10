@@ -7,6 +7,7 @@
 /// ***************************************************
 library golden_toolkit;
 
+export 'src/animated_golden.dart';
 export 'src/configuration.dart';
 export 'src/device.dart';
 export 'src/device_builder.dart';
